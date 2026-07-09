@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alpha Armour Gym</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <div class="logo">
+      Alpha Armour
+    </div>
+
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="pricing.html">Pricing</a></li>
+      <li><a href="trainers.html">Trainers</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+
+    <button type="button" class="theme-toggle" id="theme-toggle">Light Mode</button>
+  </nav>
+
+  <section class="hero">
+    <h1>Train Like A Beast</h1>
+    <p>Ahmedabad's 4.9-rated fitness center, open 24 hours</p>
+    <a href="pricing.html" class="btn">Join Now</a>
+  </section>
+
+  <section class="gym-details">
+    <div class="detail-pill">4.9 Rating</div>
+    <div class="detail-pill">911 Reviews</div>
+    <div class="detail-pill">Open 24 Hours</div>
+    <div class="detail-pill">Near Drive-In Cinema</div>
+  </section>
+
+  <section class="features">
+    <div class="feature-card">
+      <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=700&q=80" alt="Modern gym equipment and dumbbells">
+      <h2>Modern Equipment</h2>
+      <p>Train with premium strength, cardio, and functional fitness gear.</p>
+    </div>
+
+    <div class="feature-card">
+      <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=700&q=80" alt="Workout training session">
+      <h2>Expert Trainers</h2>
+      <p>Get guided by skilled coaches who help you build real progress.</p>
+    </div>
+
+    <div class="feature-card">
+      <img src="https://images.unsplash.com/photo-1571902943202-507ec2618e8f?auto=format&fit=crop&w=700&q=80" alt="Fitness gym open for training">
+      <h2>Open 24 Hours</h2>
+      <p>Work out on your schedule with round-the-clock gym access.</p>
+    </div>
+  </section>
+
+  <section class="bmi-section">
+    <div class="section-heading">
+      <h1>BMI Calculator</h1>
+      <p>Enter your weight and height to check your BMI.</p>
+    </div>
+
+    <form class="bmi-calculator" id="bmi-form">
+      <label for="weight">Weight (kg)</label>
+      <input type="number" id="weight" min="1" step="0.1" placeholder="Enter weight" required>
+
+      <label for="height">Height (cm)</label>
+      <input type="number" id="height" min="1" step="0.1" placeholder="Enter height" required>
+
+      <button type="submit" class="btn">Calculate BMI</button>
+      <p class="bmi-result" id="bmi-result">Your BMI result will appear here.</p>
+    </form>
+  </section>
+
+  <a href="https://wa.me/919726100311" class="whatsapp-btn" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    WhatsApp
+  </a>
+  <script src="script.js"></script>
+</body>
+</html>
